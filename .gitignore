@@ -1,0 +1,4 @@
+config.php
+dbtest.php
+uploads/*
+!uploads/.gitkeep
